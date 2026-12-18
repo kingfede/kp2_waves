@@ -2,7 +2,7 @@
 
 Numerical experiments on the Kadomtsev–Petviashvili (KP-II) equation, the standard model for weakly two-dimensional shallow-water waves, built around
 
-> F. Ferri, *On the scattering operator of the Kadomtsev–Petviashvili equation* (preprint)
+> F. Ferri, [*On the Scattering Operator of the Kadomtsev_Petviashvili Equation*]([INDIRIZZO](https://arxiv.org/pdf/2612.26745)).
 
 The repository contains a PyTorch pseudo-spectral solver and three experiments:
 
